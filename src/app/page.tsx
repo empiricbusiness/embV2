@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { SITE, SERVICES, SECTORS, PROOF, POSTS } from '@/data/site'
+import { SITE, SERVICES, SECTORS, STATS, POSTS } from '@/data/site'
 import { pageMeta, upcomingEvents, pastEvents, eventLd, itemListLd, faqLd } from '@/lib/seo'
 import { sectorsInUse, sectorsActive, listSentence, sectorCountWord } from '@/lib/events'
 import EventCard from '@/components/EventCard'
@@ -206,14 +206,16 @@ export default function HomePage() {
       </section>
 
       {/* ---------------------------------------------------------------- */}
-      {/* Proof strip — verifiable counts only                             */}
+      {/* Headline numbers — EBM's cumulative figures (STATS in site.ts).   */}
+      {/* Five tiles: two per row on phones with the fifth spanning both,   */}
+      {/* three per row on tablets, one row of five from lg.                */}
       {/* ---------------------------------------------------------------- */}
       <section className="section-tight border-y border-white/10 bg-navy-900">
         <div className="wrap">
-          <ul className="grid grid-cols-2 gap-x-8 gap-y-10 md:grid-cols-4">
-            {PROOF.map((p) => (
-              <li key={p.label} className="reveal flex flex-col">
-                <p className="text-[2.5rem] font-extrabold leading-none tracking-tight text-gold">
+          <ul className="grid grid-cols-2 gap-x-8 gap-y-10 md:grid-cols-3 lg:grid-cols-5">
+            {STATS.map((p) => (
+              <li key={p.label} className="reveal flex flex-col last:col-span-2 md:last:col-span-1">
+                <p className="text-[2.1rem] font-extrabold leading-none tracking-tight text-gold sm:text-[2.5rem]">
                   {p.value}
                 </p>
                 <p className="mt-2.5 text-[0.95rem] font-semibold text-white">{p.label}</p>
@@ -274,9 +276,11 @@ export default function HomePage() {
           </div>
 
           <div className="reveal relative aspect-[4/3] overflow-hidden rounded-2xl lg:aspect-auto lg:min-h-[28rem]">
+            {/* Photo supplied by EBM on 18 Dec 2026 for this section only;
+                /about and /gallery keep about-1. */}
             <Image
-              src={assets.brand['about-1'].src}
-              alt="Delegates seated at an Empiric Business Media conference in a hotel ballroom"
+              src="/images/about-ebm-hr-tech-2026.webp"
+              alt="Award winners and speakers on stage at EBM's Next-Gen HR Tech Summit & Awards 2026 in Chennai"
               fill
               loading="lazy"
               decoding="async"

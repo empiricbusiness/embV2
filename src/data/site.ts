@@ -91,20 +91,18 @@ export const SITE = {
 /* Headline statistics                                                 */
 /* ------------------------------------------------------------------ */
 /**
- * The old site animated these counters from data-target attributes:
- *   525 events, 502 partners, 4,589 speakers, 20,118 companies, 31,013 delegates
- * plus a bare "07+" badge with no unit label.
- *
- * Client decision (2 Sep 2026): flag rather than republish. These are held here
- * so they are not lost, but `verified: false` keeps them off the page.
+ * EBM's cumulative figures, shown in the band under the homepage hero and on
+ * /about. They are the old site's animated counters. On 2 Sep 2026 they were
+ * held back as unverifiable and the bands showed counts derived from EVENTS
+ * instead; EBM's mail of 18 Dec 2026 asked for these to be published, with
+ * value, category and description exactly as below.
  */
 export const STATS = [
-  { key: 'events', label: 'Events delivered', claimed: 525, verified: false },
-  { key: 'partners', label: 'Partners & sponsors', claimed: 502, verified: false },
-  { key: 'speakers', label: 'Industry speakers', claimed: 4589, verified: false },
-  { key: 'companies', label: 'Companies participated', claimed: 20118, verified: false },
-  { key: 'delegates', label: 'Delegates hosted', claimed: 31013, verified: false },
-  { key: 'years', label: 'Years in business', claimed: 7, verified: false },
+  { value: '525+', label: 'Events', note: 'Completed' },
+  { value: '502+', label: 'Partners', note: 'Trusted Partners' },
+  { value: '4,589+', label: 'Speakers', note: 'Industry Experts' },
+  { value: '20,118+', label: 'Companies', note: 'Participated' },
+  { value: '31,013+', label: 'Delegates', note: 'Business Professionals' },
 ] as const
 
 /* ------------------------------------------------------------------ */
@@ -435,11 +433,36 @@ export const ALL_EVENTS: EventRecord[] = [
     registerUrl: 'https://www.empiricbusinessmedia.com/ciso/register.html',
   },
   {
+    slug: 'manufacturing-metamorphosis-of-business-2027-10th-edition',
+    // From the 10th Edition brochure EBM sent with its mail of 18 Dec 2026.
+    // The cover prints Wednesday 3 February 2027; the mail moves the event to
+    // Wednesday 24 February 2027 ("the brochure is being updated too"), so the
+    // mail's date is published. The brochure names no venue, only Pune.
+    edition: '10th Edition',
+    name: 'Manufacturing 5.0 — Metamorphosis of Business',
+    seoName: 'Manufacturing 5.0 Summit',
+    seoTitle: 'Manufacturing 5.0 Summit 2027 — 10th Edition, Pune',
+    fullName: '10th Edition Manufacturing 5.0 — Metamorphosis of Business 2027',
+    theme: 'Innovate Boldly, Operate Intelligently, Lead Sustainably',
+    date: '2027-02-24',
+    dateLabel: 'Wednesday, 24 February 2027',
+    year: 2027,
+    timeLabel: '08:30 AM – 05:30 PM',
+    city: 'Pune',
+    venue: null,
+    sector: 'manufacturing',
+    format: 'conference',
+    status: 'upcoming',
+    featured: true,
+    image: 'poster/manufacturing-2027',
+  },
+  {
     slug: 'next-gen-hr-tech-summit-awards-2026',
     // Postponed on 29 Sep 2026, then rescheduled: the 3rd Edition brochure EBM
     // supplied on 17 Nov 2026 prints Thursday 26 November 2026, Mumbai. The
     // brochure is this edition's own artwork and is the source for the date,
     // theme, agenda, speakers, awards and partners published here.
+    // Ran on 26 Nov 2026; moved to past on 18 Dec 2026 at EBM's request.
     edition: '3rd Edition',
     name: 'Next-Gen HR Tech Summit & Awards',
     seoName: 'Next-Gen HR Tech Summit',
@@ -458,8 +481,7 @@ export const ALL_EVENTS: EventRecord[] = [
     venue: 'Peninsula Grand Hotel, Andheri',
     sector: 'hr-technology',
     format: 'conference',
-    status: 'upcoming',
-    featured: true,
+    status: 'past',
     image: 'hero/hrtech',
     externalUrl: 'https://www.empiricbusinessmedia.com/hrtech/',
     registerUrl: 'https://www.empiricbusinessmedia.com/hrtech/register.html',
@@ -1029,41 +1051,6 @@ export const EXCLUDED_EVENTS = [
   { title: 'Technology Leadership Conclave', claimed: '24 May 2023, Bengaluru', reason: 'no evidence' },
   { title: 'Business Leaders Meet', claimed: '11 May 2023, Mumbai', reason: 'no evidence' },
   { title: 'Digital Transformation Webinar Series', claimed: '15 July 2022, Online', reason: 'no evidence' },
-] as const
-
-/* ------------------------------------------------------------------ */
-/* Verifiable proof — DERIVED, never typed by hand                     */
-/* ------------------------------------------------------------------ */
-/**
- * Every number here is a `length` over real records, so it cannot drift out of
- * step with EVENTS the way the hand-written version did (it claimed 6 host
- * cities while naming only 5, and 4 verticals while 7 have run).
- *
- * Partner brands stays a literal: it counts logo files in assets.json, not
- * events. The old animated counters (525 events, 31,013 delegates) remain in
- * STATS with `verified: false` and are still not published anywhere.
- */
-const eventCities = [...new Set(EVENTS.map((e) => e.city).filter((c): c is string => Boolean(c)))]
-const eventSectors = SECTORS.filter((s) => EVENTS.some((e) => e.sector === s.slug))
-const earliestYear = Math.min(...EVENTS.map((e) => e.year))
-
-export const PROOF = [
-  {
-    value: String(EVENTS.length),
-    label: 'Editions delivered',
-    note: `Across ${eventSectors.length} industry verticals since ${earliestYear}`,
-  },
-  {
-    value: String(eventSectors.length),
-    label: 'Industry verticals',
-    note: eventSectors.map((s) => s.name).join(', '),
-  },
-  {
-    value: String(eventCities.length),
-    label: 'Host cities',
-    note: eventCities.join(', '),
-  },
-  { value: '37', label: 'Partner brands', note: 'Sponsors and exhibitors to date' },
 ] as const
 
 /* ------------------------------------------------------------------ */

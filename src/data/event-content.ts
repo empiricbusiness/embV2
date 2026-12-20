@@ -144,6 +144,322 @@ export type EventContent = {
 }
 
 export const EVENT_CONTENT: Record<string, EventContent> = {
+  /* ---------------------------------------------------------------- */
+  /* 10th Edition Manufacturing 5.0 — Metamorphosis of Business 2027.  */
+  /* From the 8-page event brochure EBM sent on 18 Dec 2026. The date  */
+  /* (24 Feb 2027) comes from EBM's covering mail; see event-notes.    */
+  /* ---------------------------------------------------------------- */
+  'manufacturing-metamorphosis-of-business-2027-10th-edition': {
+    h1: 'Manufacturing 5.0 — Metamorphosis of Business 2027',
+    showcase: {
+      logo: { src: '/images/events/manufacturing-2027/showcase/logo.webp', w: 1200, h: 417 },
+      badge: { src: '/images/events/manufacturing-2027/showcase/award-badge.webp', w: 180, h: 205 },
+      /* Each one is a subject the brochure itself puts on the programme: the
+         four panel titles (sustainable manufacturing; smart supply chains,
+         Industry 5.0, automation and robotics; the future factory). */
+      tags: ['Industry 5.0', 'Smart supply chains', 'Sustainable manufacturing', 'Automation & robotics', 'Future factory'],
+    },
+    about: [
+      'This manufacturing conference is a premier meeting ground for industry leaders and professionals, creating a vibrant platform to explore emerging innovations, exchange expertise, and spotlight breakthrough technologies.',
+      'From senior executives to engineers and innovators, participants will come together to uncover the latest industry shifts, build valuable connections, and gain actionable strategies for success in today’s fast-changing manufacturing world.',
+      'With interactive workshops, thought-provoking sessions, and technology showcases, the conference offers a 360° view of both current challenges and future opportunities shaping the industry.',
+    ],
+
+    audience: {
+      heading: 'CXOs, Managing Directors, Presidents, Vice Presidents, AVPs, Plant & Unit Heads across',
+      roles: [
+        'Manufacturing',
+        'Information Technology',
+        'Finance & Accounting',
+        'Sales & Marketing',
+        'ERP/EDP',
+        'Production & Manufacturing Engineering',
+        'Supply Chain Management',
+        'IoT & Digital Manufacturing',
+        'Operations Research',
+        'Digital Products & Innovation',
+        'Purchase & Procurement',
+        'Process Excellence',
+        'Solution Architecture',
+        'Robotics, Automation & Analytics',
+      ],
+      title: 'Manufacturing CXOs, plant heads & operations leaders',
+      /* Authored one-line scope of each function, for the tiles. General
+         descriptions of the role — not claims about the event. */
+      details: {
+        Manufacturing: 'Plant leadership, output and manufacturing strategy',
+        'Information Technology': 'Enterprise IT, infrastructure and OT/IT convergence',
+        'Finance & Accounting': 'Plant finance, cost control and capex',
+        'Sales & Marketing': 'Demand, channels and go-to-market',
+        'ERP/EDP': 'ERP platforms, data processing and integration',
+        'Production & Manufacturing Engineering': 'Process design, tooling and line efficiency',
+        'Supply Chain Management': 'Sourcing, logistics and inventory flow',
+        'IoT & Digital Manufacturing': 'Connected machines, sensors and digital twins',
+        'Operations Research': 'Planning models, scheduling and optimisation',
+        'Digital Products & Innovation': 'New products, R&D and digital offerings',
+        'Purchase & Procurement': 'Suppliers, buying and contracts',
+        'Process Excellence': 'Lean, Six Sigma and continuous improvement',
+        'Solution Architecture': 'Systems design across plant and enterprise',
+        'Robotics, Automation & Analytics': 'Robots, automation and shop-floor analytics',
+      },
+    },
+
+    industries: {
+      heading: 'Industry focus',
+      items: [
+        'Aerospace Manufacturing',
+        'Automotive Manufacturing',
+        'Electronics Manufacturing',
+        'Machinery Manufacturing',
+        'Metal Fabrication',
+        'Plastic & Rubber Products',
+        'Chemical Manufacturing',
+        'Petrochemical Manufacturing',
+        'Pharmaceutical Manufacturing',
+        'Renewable Energy Equipment Manufacturing',
+        'Medical Devices Manufacturing',
+        'Defense & Military Equipment Manufacturing',
+        'Construction Materials Manufacturing',
+        'Glass & Ceramics Manufacturing',
+        'Textile Manufacturing',
+        'Clothing & Apparel Manufacturing',
+        'Food & Beverage Manufacturing',
+        'Furniture Manufacturing',
+        'Paper & Pulp Manufacturing',
+        'Printing & Related Support Activities',
+        'Agricultural Equipment Manufacturing',
+        'Shipbuilding & Marine Equipment Manufacturing',
+        'Household Appliances Manufacturing',
+        'Cosmetic & Personal Care Products Manufacturing',
+      ],
+    },
+
+    /* Panel moderators and members are blank in the brochure, so the panels
+       carry titles only; partner slots are printed as numbered placeholders. */
+    agenda: {
+      start: '08:30',
+      end: '17:30',
+      items: [
+        { time: '09:00', title: 'Registration & Breakfast', pause: true },
+        { time: '09:15', title: 'Welcome address by Empiric Business Media' },
+        {
+          time: '09:30',
+          kind: 'Opening keynote',
+          title: 'From Factory Floor to Future Ready: Transform, Innovate, Excel',
+        },
+        { time: '09:55', title: 'Partner Presentation 1' },
+        { time: '10:15', title: 'Partner Presentation 2' },
+        {
+          time: '10:35',
+          kind: 'Panel discussion 1',
+          title: 'Driving Sustainable Manufacturing: Balancing Operational Efficiency, Lean Practices, Innovation & Environmental Responsibility',
+        },
+        { time: '11:20', title: 'Partner Presentation 3' },
+        { time: '11:40', title: 'Networking break', pause: true },
+        {
+          time: '12:00',
+          kind: 'Panel discussion 2',
+          title: 'Smart Supply Chains & Industry 5.0: Automation, IoT, Robotics & 3D Printing Driving Operational Excellence',
+        },
+        { time: '12:45', title: 'Partner Presentation 4' },
+        { time: '13:05', title: 'Partner Presentation 5' },
+        { time: '13:25', title: 'Networking Lunch', pause: true },
+        {
+          time: '14:25',
+          kind: 'Panel discussion 3',
+          title: 'Empowering the Future Factory: Aligning People, Processes & Data for Scalable Transformation, Productivity & Quality Excellence',
+        },
+        {
+          time: '15:10',
+          kind: 'Panel discussion 4',
+          title: 'Leading the Next Era of Manufacturing: Innovation, Technology, Cost Optimisation & Strategic Excellence',
+        },
+        {
+          time: '15:55',
+          kind: 'Awards ceremony',
+          title: 'Manufacturing Excellence & Innovation Awards Ceremony 2027',
+        },
+        { time: '16:10', title: 'Closing Note & Networking', pause: true },
+      ],
+    },
+
+    whyAttend: {
+      heading: 'Why should you attend?',
+      items: [
+        {
+          title: 'Future-Ready Insights',
+          body: 'Explore next-gen manufacturing trends, innovations, and disruptive technologies shaping the industry’s future.',
+        },
+        {
+          title: 'Leadership Connections',
+          body: 'Network with top executives, industry pioneers, and decision-makers driving change and growth.',
+        },
+        {
+          title: 'Ideas in Action',
+          body: 'Learn from real-world case studies, success stories, and expert perspectives you can apply immediately.',
+        },
+        {
+          title: 'Competitive Edge',
+          body: 'Gain strategic knowledge and market foresight to stay ahead in an ever-evolving landscape.',
+        },
+        {
+          title: 'Innovation Lab',
+          body: 'Collaborate in solution-driven sessions designed to tackle today’s challenges and co-create tomorrow’s opportunities.',
+        },
+      ],
+    },
+
+    /* The brochure heads this page "Invited speakers", so `confirmed` stays
+       off: no schema.org performer, and nothing on the page says confirmed.
+       Order is the brochure's, read row by row. Portraits are cropped from
+       the brochure page, inside its teal frames. */
+    speakers: {
+      heading: 'Invited speakers',
+      teaser: 'Invited: manufacturing leaders from Philips, Webasto, Uno Minda, Finolex & more',
+      people: [
+        { name: 'Sandeep Chaudhary', title: 'Managing Director and President – India Region', company: 'HUF Group', photo: '/images/events/manufacturing-2027/speakers/sandeep-chaudhary.webp' },
+        { name: 'Shashikant Gurav', title: 'VP – Manufacturing', company: 'Octillion Power Systems', photo: '/images/events/manufacturing-2027/speakers/shashikant-gurav.webp' },
+        { name: 'Dr. Vikas Prasad', title: 'President & Managing Director', company: 'Webasto Group', photo: '/images/events/manufacturing-2027/speakers/vikas-prasad.webp' },
+        { name: 'Vinay Shevade', title: 'Head Operational Excellence', company: 'ACG World', photo: '/images/events/manufacturing-2027/speakers/vinay-shevade.webp' },
+        { name: 'Subhash Singh Punjabi', title: 'CISO & Head Enterprise Architecture', company: 'Deepak Fertilisers and Petrochemicals Corp. Ltd.', photo: '/images/events/manufacturing-2027/speakers/subhash-singh-punjabi.webp' },
+        { name: 'Dr. Pramod Pandey', title: 'Global Health & Safety Engineering Leader', company: 'Philips', photo: '/images/events/manufacturing-2027/speakers/pramod-pandey.webp' },
+        { name: 'Ashok Tiwari', title: 'Chief Information Officer', company: 'Finolex Cables Ltd.', photo: '/images/events/manufacturing-2027/speakers/ashok-tiwari.webp' },
+        { name: 'Ganesh Joshi', title: 'Chief Information Officer & Associate Vice President', company: 'Nilons Enterprises Pvt Ltd', photo: '/images/events/manufacturing-2027/speakers/ganesh-joshi.webp' },
+        { name: 'Bimal Bedi', title: 'Business Material Head (Vice President)', company: 'Uno Minda', photo: '/images/events/manufacturing-2027/speakers/bimal-bedi.webp' },
+        { name: 'Ashvin Thakre', title: 'Head Strategic Sourcing & Supply Chain', company: 'Emotorad', photo: '/images/events/manufacturing-2027/speakers/ashvin-thakre.webp' },
+        { name: 'Ajay Singh', title: 'Chief Supply Chain Officer', company: 'Hindustan Platinum Pvt. Ltd.', photo: '/images/events/manufacturing-2027/speakers/ajay-singh.webp' },
+      ],
+    },
+
+    awards: {
+      name: 'Manufacturing Excellence & Innovation Awards 2027',
+      note: 'Nomination and operational charges apply.',
+      groups: [
+        {
+          name: 'Individual Categories',
+          categories: [
+            'Chief Manufacturing Officer of the Year',
+            'Chief Operating Officer of the Year',
+            'Manufacturing Leader of the Year',
+            'Emerging Leader in Manufacturing',
+            'IT Transformation Leader in Manufacturing',
+            'Women Leader in Manufacturing',
+            'Best Manufacturing Leader of the Year',
+            'Innovator in Manufacturing',
+          ],
+        },
+        {
+          name: 'Corporate / Organization Categories',
+          categories: [
+            'Best Sustainability in Manufacturing',
+            'Best Use of Technology in Plant Operations',
+            'Agility & Flexibility in Production',
+            'Best Distribution Strategy of the Year',
+            'Excellence in Manufacturing Process',
+            'Excellence in Production',
+            'Excellence in Digitalization & Automation',
+            'Factory of the Future',
+            'Production Planning Excellence',
+            'Digital Innovation in Operations',
+            'Most Innovative Manufacturing Plant',
+            'Most Sustainable Manufacturing Plant',
+            'Best-in-Class Facility with State-of-the-Art Technologies',
+          ],
+        },
+      ],
+    },
+
+    whySponsor: [
+      {
+        title: 'Brand Visibility',
+        body: 'Increase your brand’s visibility and recognition through extensive event promotion, both pre- and post-event, ensuring long-lasting exposure across various platforms and marketing channels.',
+      },
+      {
+        title: 'Target Audience Reach',
+        body: 'Access highly qualified audiences of industry professionals, decision makers, and potential clients to maximize your brand’s exposure and influence through specialized channels and promotional platforms.',
+      },
+      {
+        title: 'Thought Leadership',
+        body: 'Establish your organization as a thought leader by sharing expertise, innovative solutions, and best practices that position your brand at the forefront of the manufacturing sector.',
+      },
+      {
+        title: 'Networking Opportunities',
+        body: 'Engage with key figures in the industry, build strategic relationships, and strengthen existing partnerships through networking sessions designed to connect the manufacturing community.',
+      },
+      {
+        title: 'Product/Services Showcase',
+        body: 'Showcase your latest products, technologies, and services to a targeted group of industry professionals, creating new business prospects and potential business opportunities.',
+      },
+    ],
+
+    partners: [
+      {
+        tier: 'Mobility partner',
+        name: 'Orbitcab',
+        logo: { src: '/images/events/manufacturing-2027/partners/orbitcab.webp', w: 320, h: 113 },
+        /* The brochure prints the logo only — no write-up and no link — so the
+           card is logo-only (ShowcasePartners skips the detail panel). */
+        about: [],
+      },
+    ],
+
+    faq: [
+      {
+        q: 'When and where is the Manufacturing 5.0 Summit 2027?',
+        a: 'The 10th Edition Manufacturing 5.0 — Metamorphosis of Business 2027 takes place on Wednesday, 24 February 2027 in Pune, India, from 08:30 AM to 05:30 PM IST.',
+      },
+      {
+        q: 'Who should attend the Manufacturing 5.0 Summit?',
+        a: 'CXOs, managing directors, presidents, vice presidents, AVPs and plant and unit heads across manufacturing, IT, finance, supply chain, procurement, production engineering, process excellence, IoT and digital manufacturing, and robotics, automation and analytics.',
+      },
+      {
+        q: 'What will the 2027 summit cover?',
+        a: 'An opening keynote, “From Factory Floor to Future Ready: Transform, Innovate, Excel”, partner presentations and four panel discussions: sustainable manufacturing, smart supply chains and Industry 5.0, the future factory, and leading the next era of manufacturing.',
+      },
+      {
+        q: 'Who is speaking at the Manufacturing 5.0 Summit 2027?',
+        a: '11 manufacturing leaders are invited, including Dr. Vikas Prasad (Webasto Group), Sandeep Chaudhary (HUF Group), Dr. Pramod Pandey (Philips), Bimal Bedi (Uno Minda) and Ashok Tiwari (Finolex Cables).',
+      },
+      {
+        q: 'What are the Manufacturing Excellence & Innovation Awards 2027?',
+        a: 'The awards run across 21 categories: 8 for individuals, such as Chief Manufacturing Officer of the Year, and 13 for organisations, such as Factory of the Future. Nomination and operational charges apply. The awards ceremony is part of the summit day.',
+      },
+      {
+        q: 'Has EBM run this summit before?',
+        a: 'Yes. This is the 10th edition of the Manufacturing 5.0 — Metamorphosis of Business series, organised by Empiric Business Media.',
+      },
+      {
+        q: 'How do I register, speak or sponsor?',
+        a: 'Use Register interest, Apply to speak or Sponsor this edition on this page, or email info@empiricbusinessmedia.com. The EBM team will get back to you.',
+      },
+    ],
+
+    seo: {
+      description:
+        'Manufacturing 5.0 Summit 2027, 24 Feb, Pune: manufacturing CXOs and plant heads on Industry 5.0, smart supply chains and sustainability, plus the awards.',
+      keywords: [
+        'Manufacturing 5.0 Summit 2027',
+        'Manufacturing Summit Pune 2027',
+        'Manufacturing Metamorphosis of Business 2027',
+        'manufacturing conference India 2027',
+        'manufacturing conference Pune',
+        'Industry 5.0 conference India',
+        'smart manufacturing summit India',
+        'supply chain conference Pune',
+        'plant heads summit India',
+        'manufacturing CXO summit',
+        'Manufacturing Excellence Awards 2027',
+        'Factory of the Future award',
+        'Chief Manufacturing Officer of the Year award',
+        'Manufacturing 5.0 Summit 2027 speakers',
+      ],
+      image: '/og/manufacturing-metamorphosis-of-business-2027-10th-edition.jpg',
+      h1Tagline: 'Manufacturing Summit & Awards in Pune',
+      intro:
+        'The Manufacturing 5.0 Summit 2027 is a one-day manufacturing conference in Pune for CXOs, plant heads and operations leaders: an opening keynote, four panel discussions on sustainable manufacturing, smart supply chains, the future factory and the next era of manufacturing, and the Manufacturing Excellence & Innovation Awards.',
+    },
+  },
+
   'next-gen-hr-tech-summit-awards-2026': {
     h1: 'Next-Gen HR Tech Summit & Awards 2026',
     showcase: {
@@ -566,33 +882,35 @@ export const EVENT_CONTENT: Record<string, EventContent> = {
     ],
 
     faq: [
+      /* Past tense since the edition ran on 26 Nov 2026 (moved to past on
+         18 Dec 2026). */
       {
-        q: 'When and where is the Next-Gen HR Tech Summit & Awards 2026?',
-        a: 'The 3rd Edition Next-Gen HR Tech Summit & Awards 2026 takes place on Thursday, 26 November 2026 at the Peninsula Grand Hotel, Andheri, Mumbai, India, from 08:30 AM to 05:30 PM IST.',
+        q: 'When and where was the Next-Gen HR Tech Summit & Awards 2026?',
+        a: 'The 3rd Edition Next-Gen HR Tech Summit & Awards 2026 took place on Thursday, 26 November 2026 at the Peninsula Grand Hotel, Andheri, Mumbai, India, from 08:30 AM to 05:30 PM IST.',
       },
       {
-        q: 'Who should attend the Next-Gen HR Tech Summit?',
+        q: 'Who was the Next-Gen HR Tech Summit for?',
         a: 'CXOs, VPs and directors of human resources, talent management, employee engagement and talent acquisition, along with HR strategists and chief people officers.',
       },
       {
-        q: 'What will the 2026 summit cover?',
-        a: 'The theme is “Driving Business Growth Through Next-Gen HR Technology”. An opening keynote on the evolution of HR in 2026 is followed by four panel discussions: wellbeing at work, workplace by design, HR influence without authority, and AI assurance and people analytics.',
+        q: 'What did the 2026 summit cover?',
+        a: 'The theme was “Driving Business Growth Through Next-Gen HR Technology”. An opening keynote on the evolution of HR in 2026 was followed by four panel discussions: wellbeing at work, workplace by design, HR influence without authority, and AI assurance and people analytics.',
       },
       {
-        q: 'Who is speaking at the Next-Gen HR Tech Summit 2026?',
-        a: '28 HR leaders are named in the brochure, including Santosh Iyer (KLT Automotive), Shruti Shrivastava (Citi), Pawan Lalwani (Reliance Industries), Davis John (Raymond), Preeti Toshniwal (Zee Entertainment Enterprises), Dr. Kavindra Pant (Shapoorji Pallonji Group) and Rajendra Lingwal (Persistent Systems).',
+        q: 'Who was on the speaker line-up of the Next-Gen HR Tech Summit 2026?',
+        a: '28 HR leaders were announced in the brochure, including Santosh Iyer (KLT Automotive), Shruti Shrivastava (Citi), Pawan Lalwani (Reliance Industries), Davis John (Raymond), Preeti Toshniwal (Zee Entertainment Enterprises), Dr. Kavindra Pant (Shapoorji Pallonji Group) and Rajendra Lingwal (Persistent Systems).',
       },
       {
-        q: 'What are the HR Excellence & Innovation Awards 2026?',
-        a: 'The awards run across 44 categories: 22 for individuals, such as HR Innovator of the Year and Digital HR Leader of the Year, and 22 for organisations, such as Best HR Tech Implementation. Nomination and operational charges apply. The awards ceremony is part of the summit day.',
+        q: 'What were the HR Excellence & Innovation Awards 2026?',
+        a: 'The awards ran across 44 categories: 22 for individuals, such as HR Innovator of the Year and Digital HR Leader of the Year, and 22 for organisations, such as Best HR Tech Implementation. The awards ceremony was part of the summit day.',
       },
       {
         q: 'Has EBM run this summit before?',
-        a: 'Yes. This is the 3rd edition of the Next-Gen HR Tech Summit & Awards, organised by Empiric Business Media.',
+        a: 'Yes. This was the 3rd edition of the Next-Gen HR Tech Summit & Awards, organised by Empiric Business Media.',
       },
       {
-        q: 'How do I register, speak or sponsor?',
-        a: 'Use Register interest, Apply to speak or Sponsor this edition on this page, or email info@empiricbusinessmedia.com. The EBM team will get back to you.',
+        q: 'How can I take part in the next edition?',
+        a: 'Email info@empiricbusinessmedia.com or use the contact page, and the EBM team will share details of the next HR edition when it is announced.',
       },
     ],
 
@@ -619,7 +937,7 @@ export const EVENT_CONTENT: Record<string, EventContent> = {
       image: '/og/next-gen-hr-tech-summit-awards-2026.jpg',
       h1Tagline: 'HR Technology Summit & Awards in Mumbai',
       intro:
-        'The Next-Gen HR Tech Summit & Awards 2026 is a one-day HR technology conference in Mumbai for CHROs, HR heads and talent leaders: an opening keynote, four panel discussions on wellbeing, workplace design, HR influence and AI-driven people analytics, and the HR Excellence & Innovation Awards.',
+        'The Next-Gen HR Tech Summit & Awards 2026 was a one-day HR technology conference in Mumbai for CHROs, HR heads and talent leaders: an opening keynote, four panel discussions on wellbeing, workplace design, HR influence and AI-driven people analytics, and the HR Excellence & Innovation Awards.',
     },
 
     contacts: [

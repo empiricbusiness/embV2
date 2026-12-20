@@ -298,5 +298,10 @@
     "src": "/images/events/poster-fintax-2026.webp",
     "w": 800,
     "h": 450
+  },
+  "poster/manufacturing-2027": {
+    "src": "/images/events/poster-manufacturing-2027.webp",
+    "w": 800,
+    "h": 450
   }
 }
