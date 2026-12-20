@@ -49,7 +49,7 @@
     { "source": "/testimonials.html", "destination": "/events/" },
     { "source": "/events/enterprise-ai-security-cyber-resilience-summit-2026/", "destination": "/events/?sector=ciso-cybersecurity", "permanent": false },
     { "source": "/events/enterprise-ai-security-cyber-resilience-summit-2026", "destination": "/events/?sector=ciso-cybersecurity", "permanent": false },
-    { "source": "/events/manufacturing-metamorphosis-of-business-2026-8th-edition/", "destination": "/events/?sector=manufacturing", "permanent": false },
-    { "source": "/events/manufacturing-metamorphosis-of-business-2026-8th-edition", "destination": "/events/?sector=manufacturing", "permanent": false }
+    { "source": "/events/manufacturing-metamorphosis-of-business-2026-8th-edition/", "destination": "/events/manufacturing-metamorphosis-of-business-2027-10th-edition/", "permanent": false },
+    { "source": "/events/manufacturing-metamorphosis-of-business-2026-8th-edition", "destination": "/events/manufacturing-metamorphosis-of-business-2027-10th-edition/", "permanent": false }
   ]
 }

@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { SITE, PROOF, SECTORS, EVENTS } from '@/data/site'
+import { SITE, STATS, SECTORS, EVENTS } from '@/data/site'
 import { pageMeta } from '@/lib/seo'
 import PageHero from '@/components/PageHero'
 import JsonLd from '@/components/JsonLd'
@@ -124,10 +124,11 @@ export default function AboutPage() {
       <section className="section">
         <div className="wrap">
           <h2 className="h2 text-white">Where we have got to</h2>
-          <ul className="section-body grid grid-cols-2 gap-8 md:grid-cols-4">
-            {PROOF.map((p) => (
-              <li key={p.label} className="reveal">
-                <p className="text-[2.6rem] font-extrabold leading-none tracking-tight text-gold">
+          {/* The same five figures as the homepage band (STATS in site.ts). */}
+          <ul className="section-body grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
+            {STATS.map((p) => (
+              <li key={p.label} className="reveal last:col-span-2 md:last:col-span-1">
+                <p className="text-[2.1rem] font-extrabold leading-none tracking-tight text-gold sm:text-[2.6rem]">
                   {p.value}
                 </p>
                 <p className="mt-2 font-semibold text-white">{p.label}</p>
@@ -135,11 +136,6 @@ export default function AboutPage() {
               </li>
             ))}
           </ul>
-          <p className="mt-8 max-w-2xl text-[0.85rem] leading-relaxed text-white/65">
-            Every figure above is a count of published editions and partner brands on this site, so
-            it can be checked. Larger cumulative delegate and speaker figures are held back pending
-            client verification.
-          </p>
         </div>
       </section>
 

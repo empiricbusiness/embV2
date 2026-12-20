@@ -55,6 +55,20 @@ export const EVENT_NOTES: Record<string, EventNote> = {
         'City conflict, still open from the crawl: the hero says Mumbai; the contact page says Hyatt Regency, Chennai. The brochure says Mumbai, India.',
         'The live /hrtech/ page showed the CISO summit headline and counted down to the CISO date at the time of the crawl.',
         'No delegate price has ever been published for this event, so none is shown. Supply the ladder and set pricingPublished.',
+        'MOVED TO PAST on 18 Dec 2026 at EBM\'s request (client mail of 18 Dec): status past, featured slot handed to the 10th Edition Manufacturing summit, FAQ put into the past tense, and the city tour rail hidden because a finished edition should not advertise provisional legs. The 25 Nov 2026 brochure line-up was prepared in PR #5, which was closed unmerged on 7 Dec 2026, so the page keeps the 17 Nov line-up.',
+      ],
+  },
+  'manufacturing-metamorphosis-of-business-2027-10th-edition': {
+    source:
+        'Event brochure "10th Edition Manufacturing 5.0 — Metamorphosis of Business 2027" (8 pages, outlines only, no text layer), sent by EBM with its mail of 18 Dec 2026 — the source for everything on the page except the date. Logo, award shield, speaker photos, the Orbitcab logo, the card image and the share image are cut from its pages.',
+    conflicts: [
+        'DATE: the cover and the agenda page print Wednesday 3 February 2027; EBM\'s mail says to publish Wednesday 24 February 2027 because the brochure is being updated. 24 Feb is published. The card and share images are cropped above the cover\'s date row so they cannot contradict it.',
+        'No venue is named — only "Pune, India". TODO(client): venue, for the page and the Event structured data.',
+        'Speakers are headed "Invited speakers", so `confirmed` is not set and no performer data is emitted.',
+        'The agenda prints the four panel titles with empty "Panel Moderator" and "Panel Members" lines, and the partner slots as "Partner Presentation 1–5". Published as printed. TODO(client): panel line-ups and partner sessions.',
+        'The inside pages still carry the 7th Edition logo ("7th Edition MANUFACTURING 5.0 — Metamorphosis of Business 2026") in their footers. The cover\'s 10th Edition lockup is the one used.',
+        'Award name: the awards pages are headed "Manufacturing Excellence Awards"; the agenda line reads "Manufacturing Excellence & Innovation Awards Ceremony 2027". The agenda form is published.',
+        'Numbering: the site\'s archive runs to the 7th Edition, plus the postponed 8th; there is no 9th. The brochure says 10th and is followed.',
       ],
   },
   'fintax-summit-awards-2026': {
@@ -76,6 +90,7 @@ export const EVENT_NOTES: Record<string, EventNote> = {
     conflicts: [
         'No calendar date published — only "November 2026". No venue named.',
         'Speaker roster is identical to the 6th Edition; likely a placeholder.',
+        'Still postponed. Since 18 Dec 2026 its URLs 307 to the 10th Edition page (2027, Pune) instead of the manufacturing listing.',
       ],
   },
   'manufacturing-metamorphosis-of-business-2026-7th-edition': {

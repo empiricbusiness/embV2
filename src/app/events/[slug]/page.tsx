@@ -873,8 +873,10 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
       )}
 
       {/* The city tour. Renders only for an event whose `legs[]` names two or
-          more cities, so every existing single-city edition is untouched. */}
-      <CityTourRail event={event} />
+          more cities, so every existing single-city edition is untouched —
+          and only while the edition is ahead: a finished edition must not
+          keep advertising its provisional future legs. */}
+      {isUpcoming && <CityTourRail event={event} />}
 
       {related.length > 0 && (
         <section className="section border-t border-white/10 bg-navy-900">

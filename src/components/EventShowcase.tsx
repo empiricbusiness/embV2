@@ -638,7 +638,11 @@ export default function EventShowcase({ event, content, sectorName, related, rel
                   {content.audience?.title ?? 'industry leaders'}
                 </span>
               </p>
-              <p className="mt-3 text-[0.95rem] text-white/70">Hover or tap a card to see their session.</p>
+              {/* Only when the agenda gives someone a session: an edition whose
+                  panels are not yet cast has nothing to reveal on hover. */}
+              {speakers.some((p) => roles[p.name]) && (
+                <p className="mt-3 text-[0.95rem] text-white/70">Hover or tap a card to see their session.</p>
+              )}
             </div>
             <div className="mt-10">
               <ShowcaseSpeakers people={speakers} roles={roles} day={day} eventName={brand} />
